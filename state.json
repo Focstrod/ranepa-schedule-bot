@@ -3,7 +3,7 @@
   "current_week_end": "2026-12-06",
   "next_week_start": "2026-12-07",
   "next_week_end": "2026-12-13",
-  "message_id": 3722,
+  "message_id": 3748,
   "current_schedule": [
     {
       "date": "2026-11-30",
@@ -67,7 +67,7 @@
       "kind": "normal",
       "subject": "Межконфессиональные процессы в современном мире",
       "lesson_type": "семинар",
-      "room": "523",
+      "room": "511",
       "address": "Средний",
       "teacher": "Коваленко Владимир Дмитриевич"
     },
