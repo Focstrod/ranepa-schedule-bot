@@ -3,7 +3,7 @@
   "current_week_end": "2026-12-06",
   "next_week_start": "2026-12-07",
   "next_week_end": "2026-12-13",
-  "message_id": 3748,
+  "message_id": 3933,
   "current_schedule": [
     {
       "date": "2026-11-30",
@@ -73,8 +73,8 @@
     },
     {
       "date": "2026-12-05",
-      "start": "13:30",
-      "end": "16:20",
+      "start": "12:00",
+      "end": "14:50",
       "kind": "normal",
       "subject": "Введение в цели устойчивого развития (на английском языке)",
       "lesson_type": "лекция",
