@@ -3,7 +3,7 @@
   "current_week_end": "2026-12-13",
   "next_week_start": "2026-12-14",
   "next_week_end": "2026-12-20",
-  "message_id": 4034,
+  "message_id": 4474,
   "current_schedule": [
     {
       "date": "2026-12-07",
@@ -56,8 +56,8 @@
       "kind": "normal",
       "subject": "Основы ведения переговорного процесса",
       "lesson_type": "лекция",
-      "room": "204",
-      "address": "Тучков",
+      "room": "СДО",
+      "address": "",
       "teacher": "Шевчук Нина Викторовна"
     },
     {
