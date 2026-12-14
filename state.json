@@ -3,7 +3,7 @@
   "current_week_end": "2026-12-20",
   "next_week_start": "2026-12-21",
   "next_week_end": "2026-12-27",
-  "message_id": 4786,
+  "message_id": 4854,
   "current_schedule": [
     {
       "date": "2026-12-14",
@@ -34,8 +34,8 @@
       "kind": "normal",
       "subject": "Мировая экономика",
       "lesson_type": "семинар",
-      "room": "106",
-      "address": "Средний",
+      "room": "108",
+      "address": "Тучков",
       "teacher": "Мисько Олег Николаевич"
     },
     {
@@ -46,7 +46,7 @@
       "subject": "Основы ведения переговорного процесса",
       "lesson_type": "семинар",
       "room": "206",
-      "address": "Средний",
+      "address": "Тучков",
       "teacher": "Смирнова Марина Никитовна"
     },
     {
